@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload File PDF</title>
+</head>
+<body>
+    <h2>Unggah File PDF Anda</h2>
+    <form action="proses_uploads.php" method="POST" enctype="multipart/form-data">
+        <p>
+            <label>Pilih File (PDF saja, max 10MB):</label>
+            <input type="file" name="file_pdf" accept="application/pdf" required>
+        </p>
+        <button type="submit">Unggah</button>
+    </form>
+</body>
+</html>
